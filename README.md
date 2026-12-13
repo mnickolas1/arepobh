@@ -1,5 +1,4 @@
-[AREPO](https://arepo-code.org/) with the jet feedback model of Maragkakis et al. (2026),
-one of the three implementations compared in that paper.
+[AREPO](https://arepo-code.org/) with the jet feedback model of Maragkakis et al. (2026).
 
 The model lives on the **`jets`** branch;
 
